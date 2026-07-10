@@ -17,5 +17,21 @@ border: 2px solid black;
 
 .container{
     display: flex;
+    margin-top: 15px;
     gap: 25px;
+    
+}
+nav{
+    border: 3px solid red;
+    border-color: red;
+background-color: green;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+ align-items: center;
+}
+.help{
+    justify-content: right;
 }
