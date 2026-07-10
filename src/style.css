@@ -1,0 +1,24 @@
+.card{
+width: 200px;
+height: 200px;
+border: 2px solid black;
+}
+
+.card-headergreen{
+    width: 200px;
+    height: 90px;
+background-color: green;
+}
+
+.card-headerblue{
+    width: 200px;
+    height: 90px;
+    background-color: blue;
+
+}
+
+.container{
+    display:flex;
+    gap: 25px;
+
+}
