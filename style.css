@@ -1,0 +1,39 @@
+
+    
+.logo{
+    font-size: 30px;
+    background-color: #1ab95c;
+     }    
+
+
+ .container{
+            width: 250px;
+            height: 300px;
+            border: 2px solid black;
+            margin: 20px;
+ }
+ .cardpink{
+             background-color: pink;
+             width: 250px;
+             height: 150px;
+ }
+ .cardpurple{
+             background-color: purple;
+             width: 250px;
+             height: 150px;
+ }
+ .cardgreen{
+             background-color: green;
+             width: 250px;
+             height: 150px;
+ }
+ .bigcontainer{
+                display: flex;
+                gap: 20px;
+        
+ }
+.bigcontainer :hover{
+    transform: scale(1.1);
+}
+
+ 
