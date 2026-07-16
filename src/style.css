@@ -1,4 +1,25 @@
 .card{
+    width:200px ;
+    height: 200px;
+    border: 2px solid black;
+
+}
+
+.card-hearderpurple{
+   width: 200px;
+   height: 60px; 
+   background-color: purple;
+}
+
+.card-heardergreen{
+    width: 200px;
+    height: 60px;
+    background-color: green;
+}
+
+.container{
+    display:flex;
+    gap: 25px;
 width: 200px;
 height: 200px;
 border: 2px solid black;
