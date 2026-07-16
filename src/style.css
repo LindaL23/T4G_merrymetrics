@@ -1,58 +1,24 @@
 .card{
-    width:200px ;
-    height: 200px;
-    border: 2px solid black;
-
+width: 200px;
+height: 200px;
+border: 2px solid black;
 }
 
-.card-hearderpurple{
-   width: 200px;
-   height: 60px; 
-   background-color: purple;
-}
-
-.card-heardergreen{
+.card-headergreen{
     width: 200px;
-    height: 60px;
-    background-color: green;
+    height: 90px;
+background-color: green;
+}
+
+.card-headerblue{
+    width: 200px;
+    height: 90px;
+    background-color: blue;
+
 }
 
 .container{
     display:flex;
     gap: 25px;
-width: 200px;
-height: 200px;
-border: 2px solid black;
 
-}
-.card-headerpurple{
-    width: 200px;
-    height: 90px;
-    background-color: purple;
-}
-.cardheaderbrown{
-    width: 200px;
-    height: 90px;
-    background-color: brown;
-}
-
-.container{
-    display: flex;
-    margin-top: 15px;
-    gap: 25px;
-    
-}
-nav{
-    border: 3px solid red;
-    border-color: red;
-background-color: green;
-
-}
-.navbar{
-    display: flex;
-    justify-content: space-between;
- align-items: center;
-}
-.help{
-    justify-content: right;
 }
